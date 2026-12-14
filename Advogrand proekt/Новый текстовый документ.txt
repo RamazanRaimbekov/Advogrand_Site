@@ -1,0 +1,10 @@
+.consultant-call_btn {
+    background: rgb(207, 0, 0);
+    border: 2px solid rgb(207, 0, 0);
+    transition: background 0.2s ease-in-out 0s;
+}
+
+.consultant-call_btn:hover {
+    background: transparent;
+    color: #000;
+}
